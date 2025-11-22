@@ -6,7 +6,6 @@
 ---
 
 ## <p align="center">**RESERVAS DE SALAS DE ESTUDIO**</p>
-### <p align="center">*Subtítulo opcional (si aplica)*</p>
 ### <p align="center">**Documento SRS – Software Requirements Specification**</p>
 
 ---
