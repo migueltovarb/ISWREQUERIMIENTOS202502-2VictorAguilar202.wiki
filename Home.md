@@ -1,4 +1,4 @@
-<img width="2276" height="2049" alt="image" src="https://github.com/user-attachments/assets/924f6b5c-91e1-4a96-8a61-6854912ed676" />
+
 # <p align="center">**UNIVERSIDAD COOPERATIVA DE COLOMBIA**</p>
 # <p align="center">**INGENIERÍA DE SOFTWARE**</p>
 
