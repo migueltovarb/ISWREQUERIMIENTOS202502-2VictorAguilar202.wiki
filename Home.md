@@ -1,7 +1,7 @@
 # <p align="center">![Logo Institución](ruta_del_logo_opcional)</p>
 
-# <p align="center">**NOMBRE DE LA INSTITUCIÓN**</p>
-# <p align="center">**FACULTAD / PROGRAMA ACADÉMICO**</p>
+# <p align="center">**UNIVERSIDAD COOPERATIVA DE COLOMBIA**</p>
+# <p align="center">**INGENIERÍA DE SOFTWARE**</p>
 
 ---
 
