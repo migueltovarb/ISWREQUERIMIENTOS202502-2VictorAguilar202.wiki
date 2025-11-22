@@ -1,4 +1,4 @@
-# <p align="center">![Logo Institución](ruta_del_logo_opcional)</p>
+<img width="1622" height="559" alt="image" src="https://github.com/user-attachments/assets/694e5cd8-100c-4072-88c1-1ee17ff964cb" />
 
 # <p align="center">**UNIVERSIDAD COOPERATIVA DE COLOMBIA**</p>
 # <p align="center">**INGENIERÍA DE SOFTWARE**</p>
@@ -10,14 +10,14 @@
 
 ---
 
-## **Presentado por:**
-- Víctor Manuel Aguilar
+## <p align="center">**Presentado por:**</p>
+<p align="center">Víctor Manuel Aguilar</p>
 
-## **Docente / Asesor:**
-- Miguel Tovar
+## <p align="center">**Docente / Asesor:**</p>
+<p align="center">Miguel Tovar</p>
 
-## **Asignatura:**
-- Ingeniería de Requisitos
+## <p align="center">**Asignatura:**</p>
+<p align="center">Ingeniería de requisitos</p>
 
-## **Fecha**
-- 21/11/2025
+## <p align="center">**Fecha**</p>
+<p align="center">21/11/2025</p>
